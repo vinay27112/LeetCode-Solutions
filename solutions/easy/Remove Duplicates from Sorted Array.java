@@ -1,10 +1,12 @@
-// Title: Remove Duplicates from Sorted Array
-            // Difficulty: Easy
-            // Language: Java
-            // Link: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
-
-class Solution {
-    public int removeDuplicates(int[] nums) {
-        
-    }
+class Solution {
+    public int removeDuplicates(int[] nums) {
+        int p1 = 0;
+        for(int i=0; i<nums.length; i++){
+            if(nums[p1] != nums[i]){
+                p1++;
+                nums[p1] = nums[i];
+            }
+        }
+        return p1+1;
+    }
 }
